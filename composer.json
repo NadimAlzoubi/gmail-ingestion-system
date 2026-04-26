@@ -1,0 +1,21 @@
+{
+    "name": "customs/gmail-azure-ingestion",
+    "description": "Automated Gmail-to-Azure Ingestion & Management System for AD Customs",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "google/apiclient": "^2.15",
+        "microsoft/azure-storage-blob": "^1.5",
+        "vlucas/phpdotenv": "^5.6",
+        "monolog/monolog": "^3.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
